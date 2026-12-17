@@ -35,7 +35,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Membuat struktur folder utama.
 - [x] Memisahkan Screen, Provider, Repository, dan Model.
 - [x] Menyiapkan konfigurasi aplikasi.
-- [~] Memeriksa kembali konsistensi struktur dan konfigurasi.
+- [x] Memeriksa kembali konsistensi struktur dan konfigurasi.
 
 ## T03 — Integrasi Supabase
 **Penanggung jawab:** Tanti
