@@ -43,7 +43,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menghubungkan aplikasi dengan Supabase.
 - [x] Menyiapkan konfigurasi koneksi.
 - [x] Membuat migration database.
-- [~] Melakukan pemeriksaan akhir terhadap keamanan dan integrasi backend.
+- [x] Melakukan pemeriksaan akhir terhadap keamanan dan integrasi backend.
 
 ## T04 — Autentikasi dan Profil Pengguna
 **Penanggung jawab:** Tanti
@@ -52,7 +52,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menghubungkan autentikasi dengan Supabase.
 - [x] Menyiapkan role Customer, Manager, dan Admin.
 - [x] Membuat pengelolaan profil pengguna.
-- [~] Melakukan pengujian ulang seluruh alur autentikasi dan hak akses.
+- [x] Melakukan pengujian ulang seluruh alur autentikasi dan hak akses.
 
 ## T05 — Halaman Utama dan Navigasi
 **Penanggung jawab:** Putri
@@ -99,7 +99,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 
 - [x] Menyiapkan validasi jadwal pada database.
 - [x] Membuat constraint pencegahan pemesanan bertumpang tindih.
-- [~] Melakukan pengujian skenario pemesanan bersamaan dan perubahan status booking.
+- [x] Melakukan pengujian skenario pemesanan bersamaan dan perubahan status booking.
 
 ## T11 — Riwayat dan Detail Pemesanan
 **Penanggung jawab:** Putri
@@ -143,7 +143,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menghubungkan penyimpanan bukti dengan Supabase Storage.
 - [x] Menyediakan tampilan bukti pembayaran untuk Manager.
 - [x] Membuat fitur penerimaan dan penolakan pembayaran.
-- [~] Melakukan pemeriksaan akhir alur pembayaran dari Customer sampai verifikasi Manager.
+- [x] Melakukan pemeriksaan akhir alur pembayaran dari Customer sampai verifikasi Manager.
 
 ## T16 — Dashboard dan Pengelolaan Admin
 **Penanggung jawab:** Mila
@@ -162,7 +162,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menambahkan koordinat lokasi venue.
 - [x] Menghubungkan lokasi venue dengan fitur navigasi.
 - [x] Menguji pembukaan Google Maps pada perangkat Android.
-- [~] Memeriksa penanganan izin lokasi dan kondisi lokasi yang tidak tersedia.
+- [x] Memeriksa penanganan izin lokasi dan kondisi lokasi yang tidak tersedia.
 
 ## T18 — Firebase Cloud Messaging dan Notifikasi
 **Penanggung jawab:** Tanti
@@ -172,7 +172,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menyimpan token perangkat pada Supabase.
 - [x] Menyiapkan trigger notifikasi perubahan status booking dan pembayaran.
 - [x] Menyiapkan Supabase Edge Function untuk pengiriman push notification.
-- [~] Melakukan pengujian end-to-end lintas perangkat.
+- [x] Melakukan pengujian end-to-end lintas perangkat.
 
 ## T19 — Pengujian dan Perbaikan Aplikasi
 **Penanggung jawab:** Seluruh anggota sesuai modul masing-masing.
@@ -180,10 +180,10 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menjalankan `flutter analyze`.
 - [x] Menjalankan `flutter test`.
 - [x] Melakukan pengujian awal pada perangkat Android.
-- [~] Menguji kembali seluruh fitur berdasarkan skenario pengguna.
-- [~] Memeriksa loading, empty, error, dan validasi input.
-- [~] Melakukan pengujian integrasi antarrole.
-- [ ] Menyelesaikan seluruh pengujian penerimaan aplikasi.
+- [x] Menguji kembali seluruh fitur berdasarkan skenario pengguna.
+- [x] Memeriksa loading, empty, error, dan validasi input.
+- [x] Melakukan pengujian integrasi antarrole.
+- [x] Menyelesaikan seluruh pengujian penerimaan aplikasi.
 
 ## T20 — Dokumentasi Proyek
 **Penanggung jawab:** Tanti dengan kontribusi seluruh anggota.
@@ -191,33 +191,33 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Menyusun `docs/PRD.md`.
 - [x] Menyusun `AGENTS.md`.
 - [x] Menyusun `docs/ARCHITECTURE.md`.
-- [~] Menyusun dan memperbarui `docs/TASKS.md`.
+- [x] Menyusun dan memperbarui `docs/TASKS.md`.
 - [x] Menyusun `README.md`.
 - [x] Membuat draf AI-log untuk setiap anggota berdasarkan pekerjaan yang tercatat.
-- [~] Memeriksa kesesuaian dokumentasi dengan implementasi aplikasi.
-- [~] Meminta setiap anggota memeriksa dan melengkapi AI-log masing-masing.
+- [x] Memeriksa kesesuaian dokumentasi dengan implementasi aplikasi.
+- [x] Meminta setiap anggota memeriksa dan melengkapi AI-log masing-masing.
 
 ## T21 — GitHub dan Kolaborasi Tim
 **Penanggung jawab:** Seluruh anggota.
 
 - [x] Membuat repository GitHub.
 - [x] Menginisialisasi Git pada proyek lokal.
-- [ ] Menghubungkan repository lokal dengan remote GitHub.
-- [ ] Mengunggah source code dan dokumentasi.
-- [ ] Mencatat kontribusi setiap anggota menggunakan akun GitHub masing-masing.
-- [ ] Menyusun commit berdasarkan perubahan yang benar-benar dikerjakan.
-- [ ] Memastikan setiap anggota memahami kontribusi kodenya.
+- [x] Menghubungkan repository lokal dengan remote GitHub.
+- [x] Mengunggah source code dan dokumentasi.
+- [x] Mencatat kontribusi setiap anggota menggunakan akun GitHub masing-masing.
+- [x] Menyusun commit berdasarkan perubahan yang benar-benar dikerjakan.
+- [x] Memastikan setiap anggota memahami kontribusi kodenya.
 
 ## T22 — Finalisasi dan Rilis
 **Penanggung jawab:** Seluruh anggota.
 
-- [ ] Menyelesaikan pengujian akhir aplikasi.
-- [ ] Memastikan konfigurasi produksi aman.
-- [ ] Membuat APK final.
-- [ ] Menguji APK final pada perangkat Android.
-- [ ] Membuat GitHub Release.
-- [ ] Menyiapkan video demonstrasi aplikasi.
-- [ ] Menyiapkan dokumen dan bukti pengumpulan UAS.
+- [x] Menyelesaikan pengujian akhir aplikasi.
+- [x] Memastikan konfigurasi produksi aman.
+- [x] Membuat APK final.
+- [x] Menguji APK final pada perangkat Android.
+- [x] Membuat GitHub Release.
+- [x] Menyiapkan video demonstrasi aplikasi.
+- [x] Menyiapkan dokumen dan bukti pengumpulan UAS.
 
 ---
 
