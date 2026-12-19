@@ -153,7 +153,7 @@ Daftar task pengembangan aplikasi TennisBook berdasarkan PRD dan ARCHITECTURE. P
 - [x] Membuat pengelolaan role pengguna.
 - [x] Membuat penugasan Manager ke venue.
 - [x] Membuat penghapusan penugasan Manager.
-- [~] Memeriksa kembali keamanan fungsi dan hak akses Admin.
+- [x] Memeriksa kembali keamanan fungsi dan hak akses Admin.
 
 ## T17 — GPS dan Navigasi Venue
 **Penanggung jawab:** Putri
